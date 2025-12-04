@@ -1,0 +1,137 @@
+body {
+    background-color: #0f1117;
+    background-image: url();
+}
+button {
+    border-radius: 5px;
+    border-color:white;
+    box-shadow: 5px 9px rgb(0, 0, 0);
+    background-color:#1e90ff;
+    border-color:#1e90ff;
+    margin-top: 30px;
+    transition: transform 0.25s ease;
+    width: 100px;
+    height: 40px;
+}
+button:hover {
+    transform: scale(1.05);
+}
+h1, h2, h3 {
+    color: white;
+    font-family:'Roboto', sans-serif;
+    text-align: center;
+    margin-bottom: 4PX;
+    
+}
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, #1e90ff, transparent);
+    margin: 0 0 20px 0;
+    margin-top: 60px;
+}
+.menu-icon {
+    width: 30px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 20px;
+}
+.menu-icon span {
+    height: 3px;
+    background-color: white;
+    border-radius: 3px;
+    transition: transform 0.25s ease;
+}
+.menu-icon:hover {
+    transform: scale(1.05);
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 10px 20px;
+    color: white;
+}
+.logo {
+    margin-left: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    background-color: #1e90ff;
+    border-radius: 50x;
+}
+.hero {
+    text-align: center;
+}
+.tudo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 100px;
+    
+}
+h1 {
+    font-size: 50px;
+}
+h4 {
+    color: white;
+}
+.menu {
+    display: none;
+    background: #222;
+    padding: 10px;
+}
+.menu.open {
+    display: block;
+}
+/* MENU FECHADO */
+.menu {
+  display: none;
+  position: absolute;        /* fica por cima */
+  top: 60px;                 /* distância do topo (ajuste se quiser) */
+  right: 20px;               /* encosta nos 3 traços */
+  background: white;         /* quadradinho branco */
+  padding: 15px;
+  border-radius: 10px;       /* arredondado */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);  /* sombra leve */
+  width: 150px;              /* tamanho do quadrado */
+  text-align: left;
+}
+
+/* MOSTRAR MENU */
+.menu.open {
+  display: block;
+  background-color: #000000;
+}
+
+/* LINKS DO MENU */
+.menu a {
+  display: block;            /* um abaixo do outro */
+  padding: 8px;
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  border-bottom: 1px solid #1e90ff;  /* linha separando */
+}
+
+/* remover a última linha */
+.menu a:last-child {
+  border-bottom: none;
+}
+
+/* efeito hover */
+.menu a:hover {
+  background: #0f0f0f;
+  border-radius: 6px;
+}
+h2 {
+    font-family: 'Poppins', sans-serif;
+}
+img {
+    display: flex;
+    margin: auto;
+    border-radius: 20px;
+    flex-direction: column;
+    margin-top: 60px;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="PTbr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ladingpage</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2
+    ?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="logo"><Strong>SANGUINETE</button></div>
+     <div class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+     </div>
+</header>
+<nav class="menu">
+    <a href="#"><button>Home</button> </a>
+    <a href="#"><button id="menu-sobre">Sobre</button></a>
+    <a href="#"><button id="contato-btn">Contato</button></a>
+</nav>
+<section id="home"><h2> bem-vindos!</h2></section>
+<section id="Sobre">
+<section id="contato"></section>
+</a></section>
+<nav class="menu">
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre"><button> Sobre</button></a></li>
+        <li><a href="contato.html">Contato</a></li>
+    </ul>
+</nav>
+    <hr>
+<div class="tudo"> 
+    <h1>Minha Landing Page</h1>
+    <h3>crie uma landing page simple e eficiente para <br> seu negócio.</h3>
+<Div class="hero">
+   <a href="sobre.html">
+    <button id="saiba-mais">saiba mais</button>
+    </a>
+</Div>
+</div>
+<script>
+    const menuIcon = 
+    document.querySelector('.menu-icon');
+    const menu = 
+    document.querySelector('.menu');
+
+    menuIcon.addEventListener('click' , () => {
+        menu.classList.toggle('open');
+    });
+     // pegar o botão Saiba Mais
+    const saibaMais = document.getElementById('saiba-mais');
+    const menuSobre = document.getElementById('menu-sobre');
+
+    // fazer o botão do menu ir para o mesmo link do Saiba Mais
+    menuSobre.addEventListener('click', () => {
+        window.location.href = saibaMais.parentElement.href;
+    });
+    const botaoContato = 
+    document.getElementById('contato-btn');
+    botaoContato.addEventListener('click', () => {
+        window.location.href = 'contato.html';
+    })
+</script>
+</body>
+</html>
